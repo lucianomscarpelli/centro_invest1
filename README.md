@@ -1,2 +1,2 @@
 # centro_invest1
-Se realizo  un programa que lee información de centros de investigación de Universidades Nacionales. El programa solicita ingresar datos y  muestra en pantalla: Cantidad total de centros para cada universidad. ● Universidad con mayor cantidad de investigadores en sus centros. ● Los dos centros con menor cantidad de becarios.
+A program was developed that reads information from research centers at national universities. The program prompts the user to enter data and displays the following on screen: Total number of centers for each university. ● University with the highest number of researchers in its centers. ● The two centers with the fewest research fellows.
